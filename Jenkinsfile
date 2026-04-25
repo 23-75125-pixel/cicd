@@ -10,7 +10,7 @@ pipeline {
  
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/YOUR_USERNAME/cicd.git', branch: 'main'
+                git url: 'https://github.com/23-75125-pixel/cicd.git', branch: 'main'
         	}
     	}
  
